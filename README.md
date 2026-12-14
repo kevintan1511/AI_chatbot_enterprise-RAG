@@ -1,34 +1,38 @@
 # AI / Data Science / Data Analyst Daily Radar
 
-> Cap nhat tu dong hang ngay tu **Hugging Face** & **Kaggle** | Lan cap nhat gan nhat: `2026-12-14 14:04:42 ICT`
+> Cập nhật tự động hằng ngày từ **Hugging Face** & **Kaggle** | Lần cập nhật gần nhất: `2026-12-14 14:40:14 ICT`
 
-## Thong ke hom nay
+## Thống kê hôm nay
 
-- **Tong so tai nguyen da loc**: `350`
-- **Theo nguon**: HF Models `115` | HF Datasets `111` | Kaggle Datasets `114` | Kaggle Competitions `10`
-- **Theo dinh huong nghe**: AI Engineer `135` | Data Science `128` | Data Analyst `87`
+- **Tổng số tài nguyên đã lọc**: `350`
+- **Theo nguồn**: HF Models `115` | HF Datasets `111` | Kaggle Datasets `114` | Kaggle Competitions `10`
+- **Theo định hướng nghề**: AI Engineer `135` | Data Science `128` | Data Analyst `87`
 
-## File loc nhanh cho VS Code
+## File lọc nhanh cho VS Code
 
-- [`quick_filter_all.txt`](quick_filter_all.txt): Tong hop ca Hugging Face + Kaggle (1 dong / muc, bam `Ctrl+F` loc ngay).
-- [`huggingface/hf_quick_filter.txt`](huggingface/hf_quick_filter.txt): Chi rieng Hugging Face.
-- [`kaggle/kaggle_quick_filter.txt`](kaggle/kaggle_quick_filter.txt): Chi rieng Kaggle.
-- Bao cao chi tiet hom nay: [Hugging Face (2026-12-14)](huggingface/data/daily/2026-12-14.md) | [Kaggle (2026-12-14)](kaggle/data/daily/2026-12-14.md)
+- [`quick_filter_all.txt`](quick_filter_all.txt): Tổng hợp cả Hugging Face + Kaggle (1 dòng / mục, bấm `Ctrl+F` lọc ngay).
+- [`huggingface/hf_quick_filter.txt`](huggingface/hf_quick_filter.txt): Chỉ riêng Hugging Face.
+- [`kaggle/kaggle_quick_filter.txt`](kaggle/kaggle_quick_filter.txt): Chỉ riêng Kaggle.
+- Báo cáo chi tiết hôm nay: [Hugging Face (2026-12-14)](huggingface/data/daily/2026-12-14.md) | [Kaggle (2026-12-14)](kaggle/data/daily/2026-12-14.md)
 
-## Chu de dang theo doi (Huong ra san pham ban duoc)
+## Chủ đề đang theo dõi (Hướng ra sản phẩm bán được)
 
-| Role | Topic | Tu khoa | San pham dau ra cho khach hang |
+| Role | Topic | Từ khóa | Sản phẩm đầu ra cho khách hàng |
 | :--- | :--- | :--- | :--- |
-| `AI_ENGINEER` | `rag-chatbot` | `rag, embedding, document-qa` | Chatbot hoi dap tai lieu / RAG doanh nghiep |
-| `AI_ENGINEER` | `vietnamese-ai` | `vietnamese, ocr, speech-recognition` | Trich xuat chung tu OCR & AI tieng Viet |
-| `AI_ENGINEER` | `llm-agent` | `function-calling, agent, lora` | AI Agent tu dong hoa & fine-tune nhe |
-| `DATA_SCIENCE` | `forecasting` | `forecasting, time-series, demand` | Du bao doanh thu & ton kho |
-| `DATA_SCIENCE` | `fraud-churn-risk` | `fraud, churn, credit-scoring` | Phat hien gian lan & du doan roi bo |
-| `DATA_SCIENCE` | `recommendation` | `recommendation, recommender` | He thong goi y san pham |
-| `DATA_ANALYST` | `ecommerce-sales` | `ecommerce, retail, sales` | Dashboard doanh thu & hieu suat ban hang |
-| `DATA_ANALYST` | `customer-marketing` | `customer-segmentation, marketing, rfm` | Phan khuc khach hang & toi uu Marketing ROI |
+| `AI_ENGINEER` | `rag-chatbot` | `rag, embedding, document-qa` | Chatbot hỏi đáp tài liệu / RAG doanh nghiệp |
+| `AI_ENGINEER` | `vietnamese-ai` | `vietnamese, ocr, speech-recognition` | Trích xuất chứng từ OCR & AI tiếng Việt |
+| `AI_ENGINEER` | `llm-agent` | `function-calling, agent, lora` | AI Agent tự động hóa & fine-tune nhẹ |
+| `DATA_SCIENCE` | `forecasting` | `forecasting, time-series, demand` | Dự báo doanh thu & tồn kho |
+| `DATA_SCIENCE` | `fraud-churn-risk` | `fraud, churn, credit-scoring` | Phát hiện gian lận & dự đoán rời bỏ |
+| `DATA_SCIENCE` | `recommendation` | `recommendation, recommender` | Hệ thống gợi ý sản phẩm |
+| `DATA_ANALYST` | `ecommerce-sales` | `ecommerce, retail, sales` | Dashboard doanh thu & hiệu suất bán hàng |
+| `DATA_ANALYST` | `customer-marketing` | `customer-segmentation, marketing, rfm` | Phân khúc khách hàng & tối ưu Marketing ROI |
 
-## Cach chay thu cong tren may
+## Dự án đang triển khai
+
+- [**Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp (Enterprise RAG MVP)**](projects/rag-chatbot/README.md): Nạp tài liệu nội bộ (`.txt`, `.md`, `.csv`, `.json`, `.docx`, `.pdf`), tìm kiếm tiếng Việt có dấu & không dấu, trả lời kèm trích dẫn nguồn và giao diện Web/API.
+
+## Cách chạy thủ công trên máy
 
 ```bash
 pip install -r requirements.txt

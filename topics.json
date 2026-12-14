@@ -9,7 +9,7 @@
           "embedding",
           "document-qa"
         ],
-        "product": "Chatbot hoi dap tai lieu / RAG doanh nghiep"
+        "product": "Chatbot hỏi đáp tài liệu / RAG doanh nghiệp"
       },
       {
         "topic": "vietnamese-ai",
@@ -18,7 +18,7 @@
           "ocr",
           "speech-recognition"
         ],
-        "product": "Trich xuat chung tu OCR & AI tieng Viet"
+        "product": "Trích xuất chứng từ OCR & AI tiếng Việt"
       },
       {
         "topic": "llm-agent",
@@ -27,7 +27,7 @@
           "agent",
           "lora"
         ],
-        "product": "AI Agent tu dong hoa & fine-tune nhe"
+        "product": "AI Agent tự động hóa & fine-tune nhẹ"
       }
     ],
     "DATA_SCIENCE": [
@@ -38,7 +38,7 @@
           "time-series",
           "demand"
         ],
-        "product": "Du bao doanh thu & ton kho"
+        "product": "Dự báo doanh thu & tồn kho"
       },
       {
         "topic": "fraud-churn-risk",
@@ -47,7 +47,7 @@
           "churn",
           "credit-scoring"
         ],
-        "product": "Phat hien gian lan & du doan roi bo"
+        "product": "Phát hiện gian lận & dự đoán rời bỏ"
       },
       {
         "topic": "recommendation",
@@ -55,7 +55,7 @@
           "recommendation",
           "recommender"
         ],
-        "product": "He thong goi y san pham"
+        "product": "Hệ thống gợi ý sản phẩm"
       }
     ],
     "DATA_ANALYST": [
@@ -66,7 +66,7 @@
           "retail",
           "sales"
         ],
-        "product": "Dashboard doanh thu & hieu suat ban hang"
+        "product": "Dashboard doanh thu & hiệu suất bán hàng"
       },
       {
         "topic": "customer-marketing",
@@ -75,7 +75,7 @@
           "marketing",
           "rfm"
         ],
-        "product": "Phan khuc khach hang & toi uu Marketing ROI"
+        "product": "Phân khúc khách hàng & tối ưu Marketing ROI"
       }
     ]
   }
