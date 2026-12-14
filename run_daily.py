@@ -1,6 +1,9 @@
-"""Run both Hugging Face and Kaggle collectors and build unified VS Code + GitHub outputs."""
+"""Run both Hugging Face and Kaggle collectors, build summaries, and optionally publish."""
 
+import argparse
 from collections import Counter
+import importlib.util
+import os
 from pathlib import Path
 import sys
 
@@ -9,8 +12,16 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from common import load_topics, now_vn_iso, today_vn, write_quick_filter
-from huggingface.fetch_hf import collect_huggingface
-from kaggle.fetch_kaggle import collect_kaggle
+
+
+def _load_local_module(module_name: str, file_path: Path):
+    """Load a local script directly by file path to avoid shadowing PyPI packages."""
+    spec = importlib.util.spec_from_file_location(module_name, str(file_path))
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load module from {file_path}")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def build_readme(all_items: list[dict]) -> None:
@@ -52,27 +63,62 @@ def build_readme(all_items: list[dict]) -> None:
             "",
             "## Dự án đang triển khai",
             "",
-            "- [**Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp (Enterprise RAG MVP)**](projects/rag-chatbot/README.md): Nạp tài liệu nội bộ (`.txt`, `.md`, `.csv`, `.json`, `.docx`, `.pdf`), tìm kiếm tiếng Việt có dấu & không dấu, trả lời kèm trích dẫn nguồn và giao diện Web/API.",
+            "- [**Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp (Enterprise RAG MVP)**](projects/rag-chatbot/README.md): Nạp tài liệu nội bộ (`.txt`, `.md`, `.csv`, `.json`, `.docx`, `.pdf`), tìm kiếm tiếng Việt có dấu & không dấu, trả lời kèm trích dẫn nguồn và giao diện Web/API (sẵn sàng deploy lên Hugging Face Spaces).",
             "",
             "## Cách chạy thủ công trên máy",
             "",
             "```bash",
             "pip install -r requirements.txt",
             "python run_daily.py",
+            "# Nếu muốn đẩy đồng thời Dataset lên Hugging Face & Kaggle:",
+            "python run_daily.py --publish",
             "```",
         ]
     )
     (ROOT_DIR / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def run_publishers(deploy_space: bool = False) -> None:
+    """Publish collected datasets to Hugging Face and Kaggle if Write credentials are set."""
+    pub_hf = _load_local_module("local_publish_hf", ROOT_DIR / "huggingface" / "publish_hf.py")
+    pub_kg = _load_local_module("local_publish_kaggle", ROOT_DIR / "kaggle" / "publish_kaggle.py")
+
+    try:
+        pub_hf.publish_dataset_to_hf()
+    except Exception as exc:
+        print(f"[HF Publish] Warning: {exc}")
+
+    if deploy_space:
+        try:
+            pub_hf.publish_rag_space_to_hf()
+        except Exception as exc:
+            print(f"[HF Space] Warning: {exc}")
+
+    try:
+        pub_kg.publish_dataset_to_kaggle()
+    except Exception as exc:
+        print(f"[Kaggle Publish] Warning: {exc}")
+
+
 def main() -> None:
-    """Collect data from both platforms and generate unified summaries."""
-    hf_items = collect_huggingface()
-    kg_items = collect_kaggle()
+    """Collect data from both platforms, generate summaries, and optionally publish."""
+    parser = argparse.ArgumentParser(description="Daily Hugging Face & Kaggle Radar")
+    parser.add_argument("--publish", action="store_true", help="Also publish datasets to Hugging Face & Kaggle")
+    parser.add_argument("--deploy-space", action="store_true", help="Also deploy RAG Chatbot to Hugging Face Space")
+    args = parser.parse_args()
+
+    fetch_hf = _load_local_module("local_fetch_hf", ROOT_DIR / "huggingface" / "fetch_hf.py")
+    fetch_kg = _load_local_module("local_fetch_kaggle", ROOT_DIR / "kaggle" / "fetch_kaggle.py")
+
+    hf_items = fetch_hf.collect_huggingface()
+    kg_items = fetch_kg.collect_kaggle()
     all_items = sorted(hf_items + kg_items, key=lambda x: (x["role"], x["source"], -x["downloads"]))
     write_quick_filter(ROOT_DIR / "quick_filter_all.txt", "ALL SOURCES QUICK FILTER (HF + KAGGLE)", all_items)
     build_readme(all_items)
     print(f"[Daily Radar] Done! Total unified items: {len(all_items)}")
+
+    if args.publish or os.getenv("PUBLISH_DAILY") == "1":
+        run_publishers(deploy_space=args.deploy_space)
 
 
 if __name__ == "__main__":

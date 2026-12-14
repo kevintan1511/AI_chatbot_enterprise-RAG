@@ -1,5 +1,6 @@
 """Flask Web UI and REST API for the Enterprise Document QA (RAG) Chatbot."""
 
+import os
 from pathlib import Path
 from flask import Flask, jsonify, render_template, request
 from werkzeug.utils import secure_filename
@@ -61,4 +62,4 @@ def api_chat():
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=False)
+    app.run(host=os.getenv("APP_HOST", "127.0.0.1"), port=int(os.getenv("PORT", "5000")), debug=False)

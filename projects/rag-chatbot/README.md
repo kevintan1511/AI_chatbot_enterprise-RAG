@@ -1,3 +1,12 @@
+---
+title: Enterprise RAG Chatbot
+emoji: 🤖
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+---
+
 # Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp (Enterprise RAG MVP)
 
 Sản phẩm mẫu cho khách hàng doanh nghiệp: **Hỏi đáp tài liệu nội bộ (PDF, DOCX, TXT, MD, CSV, JSON) có trích dẫn nguồn**, chống ảo giác, hỗ trợ tiếng Việt có dấu và không dấu.
