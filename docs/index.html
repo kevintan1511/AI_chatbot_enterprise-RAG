@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise RAG Chatbot — Web Demo (GitHub Pages)</title>
+  <style>
+    :root { --bg:#0f172a; --panel:#111827; --card:#1e293b; --accent:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --border:#334155; }
+    * { box-sizing:border-box; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    body { margin:0; background:var(--bg); color:var(--text); display:grid; grid-template-columns:320px 1fr; min-height:100vh; }
+    @media (max-width: 820px) { body { grid-template-columns:1fr; } aside { border-right:none; border-bottom:1px solid var(--border); } }
+    aside { background:var(--panel); border-right:1px solid var(--border); padding:20px; display:flex; flex-direction:column; gap:16px; }
+    main { display:flex; flex-direction:column; height:100vh; }
+    h1 { font-size:18px; margin:0; color:var(--accent); }
+    h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 0 8px; }
+    .sub { font-size:12px; color:var(--muted); margin:6px 0 0; line-height:1.45; }
+    .doc-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; max-height:220px; overflow-y:auto; }
+    .doc-item { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:13px; display:flex; justify-content:space-between; gap:8px; }
+    .badge { color:var(--accent); font-weight:600; font-size:12px; white-space:nowrap; }
+    .box { background:var(--card); border:1px dashed var(--border); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:8px; }
+    button { background:var(--accent); color:#0f172a; border:none; border-radius:8px; padding:9px 14px; font-weight:700; cursor:pointer; }
+    button:hover { opacity:.9; }
+    .chip { background:var(--card); color:var(--text); border:1px solid var(--border); font-weight:500; font-size:12px; padding:6px 10px; text-align:left; }
+    .samples { display:flex; flex-wrap:wrap; gap:6px; }
+    .chat-box { flex:1; padding:24px; overflow-y:auto; display:flex; flex-direction:column; gap:14px; }
+    .msg { max-width:820px; padding:14px 16px; border-radius:12px; line-height:1.55; white-space:pre-wrap; }
+    .user { align-self:flex-end; background:#0284c7; color:#fff; }
+    .bot { align-self:flex-start; background:var(--card); border:1px solid var(--border); }
+    .meta { margin-top:8px; font-size:12px; color:var(--muted); }
+    details { margin-top:8px; font-size:12px; color:var(--muted); }
+    summary { cursor:pointer; color:var(--accent); }
+    .cite { background:#0f172a; border:1px solid var(--border); padding:8px; border-radius:6px; margin-top:6px; }
+    .input-bar { border-top:1px solid var(--border); padding:14px 24px; display:flex; gap:10px; background:var(--panel); }
+    input[type="text"] { flex:1; padding:11px 14px; border-radius:8px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:14px; }
+    a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <aside>
+    <div>
+      <h1>Enterprise RAG Web Demo</h1>
+      <p class="sub">Chạy trực tiếp trên trình duyệt (GitHub Pages). Hỗ trợ hỏi đáp tiếng Việt có dấu &amp; không dấu kèm trích dẫn nguồn.</p>
+    </div>
+
+    <div>
+      <h2>Tài liệu đang nạp (<span id="docCount">0</span>)</h2>
+      <ul class="doc-list" id="docList"></ul>
+    </div>
+
+    <div class="box">
+      <h2>Nạp thêm tài liệu (.txt .md .csv)</h2>
+      <input type="file" id="fileInput" accept=".txt,.md,.csv,.json" multiple />
+      <button type="button" onclick="loadUserFiles()">Nạp vào bộ nhớ trình duyệt</button>
+      <div id="uploadStatus" class="sub" style="margin:0;"></div>
+    </div>
+
+    <div>
+      <h2>Câu hỏi mẫu demo khách hàng</h2>
+      <div class="samples">
+        <button type="button" class="chip" onclick="askSample('Nhân viên chính thức có bao nhiêu ngày phép năm và thưởng tháng 13 tính sao?')">Phép năm &amp; Thưởng T13</button>
+        <button type="button" class="chip" onclick="askSample('Thời hạn bảo hành phần cứng và điều kiện đổi trả 7 ngày là gì?')">Bảo hành &amp; Đổi trả</button>
+        <button type="button" class="chip" onclick="askSample('Gói Chatbot AI Starter và Business giá bao nhiêu?')">Báo giá Chatbot AI</button>
+        <button type="button" class="chip" onclick="askSample('Cong thuc nau pho bo la gi?')">Test chặn ngoài phạm vi</button>
+      </div>
+    </div>
+
+    <div class="sub">
+      Mã nguồn Python Flask + API đầy đủ:
+      <a href="https://github.com/kevintan1511/AI_chatbot_enterprise-RAG/tree/main/projects/rag-chatbot" target="_blank" rel="noopener">projects/rag-chatbot</a>
+    </div>
+  </aside>
+
+  <main>
+    <div class="chat-box" id="chatBox">
+      <div class="msg bot">Xin chào! Đây là bản Web Demo Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp. Bạn có thể hỏi về chính sách nhân sự, quy trình bảo hành, bảng giá dịch vụ AI hoặc nạp thêm file `.txt` / `.md` / `.csv` của doanh nghiệp để thử ngay.</div>
+    </div>
+    <form class="input-bar" onsubmit="handleAsk(event)">
+      <input type="text" id="questionInput" placeholder="Nhập câu hỏi (có dấu hoặc không dấu đều được)..." required />
+      <button type="submit">Gửi câu hỏi</button>
+    </form>
+  </main>
+
+  <script>
+    const SAMPLE_DOCS = [
+      {
+        name: "chinh_sach_nhan_su.md",
+        text: `# Chính sách Nhân sự & Nghỉ phép Nội bộ
+
+## 1. Thời gian làm việc
+- Giờ làm việc hành chính: Từ Thứ 2 đến Thứ 6, sáng 08:30 - 12:00, chiều 13:30 - 17:30.
+- Nhân viên được phép làm việc linh hoạt (Hybrid) tối đa 2 ngày/tháng khi có sự đồng ý của Quản lý trực tiếp.
+
+## 2. Chế độ nghỉ phép năm
+- Nhân viên chính thức có **12 ngày phép năm** hưởng nguyên lương (tính 1 ngày/tháng).
+- Thâm niên mỗi 3 năm làm việc liên tục được cộng thêm 1 ngày phép năm.
+- Nghỉ phép dưới 2 ngày: gửi đơn trên hệ thống HR trước ít nhất 24 giờ.
+- Nghỉ phép từ 3 ngày trở lên: gửi đơn trước ít nhất 5 ngày làm việc.
+
+## 3. Nghỉ ốm và chế độ khác
+- Nghỉ ốm có giấy xác nhận của cơ sở y tế được hưởng chế độ BHXH theo quy định.
+- Nhân viên kết hôn được nghỉ 3 ngày hưởng nguyên lương.
+- Thưởng tháng 13 áp dụng cho nhân viên có thời gian làm việc từ đủ 6 tháng trở lên trong năm tài chính (tính theo tỷ lệ số tháng làm việc nếu dưới 12 tháng).`
+      },
+      {
+        name: "quy_trinh_bao_hanh.md",
+        text: `# Quy trình Bảo hành & Đổi trả Sản phẩm cho Khách hàng
+
+## 1. Điều kiện đổi trả trong 7 ngày
+- Khách hàng được đổi mới 1-1 trong vòng **7 ngày** kể từ ngày nhận hàng nếu sản phẩm có lỗi kỹ thuật từ nhà sản xuất.
+- Sản phẩm đổi trả phải còn nguyên tem bảo hành, đầy đủ hộp và phụ kiện đi kèm.
+
+## 2. Thời hạn bảo hành tiêu chuẩn
+- Thiết bị phần cứng: bảo hành **12 tháng** theo số serial điện tử.
+- Phần mềm và gói cài đặt: hỗ trợ kỹ thuật miễn phí trong **6 tháng** đầu tiên.
+- Thời gian xử lý bảo hành tối đa: **3 - 5 ngày làm việc** kể từ khi trung tâm kỹ thuật tiếp nhận.
+
+## 3. Các trường hợp từ chối bảo hành
+- Sản phẩm bị vào nước, rơi vỡ, cháy nổ do sử dụng sai nguồn điện quy định.
+- Tem niêm phong bị rách hoặc có dấu hiệu tự ý tháo sửa bởi bên thứ ba không ủy quyền.`
+      },
+      {
+        name: "bang_gia_dich_vu_ai.md",
+        text: `# Bảng giá & Gói triển khai Chatbot AI Doanh nghiệp
+
+## 1. Gói Starter (Dành cho Shop & SME)
+- Chi phí triển khai một lần: **8.000.000 VND**.
+- Bao gồm: Nạp tối đa 200 tài liệu (PDF/Word/Markdown), giao diện web chat, chạy nội bộ hoặc VPS riêng.
+- Thời gian bàn giao: 5 ngày làm việc.
+
+## 2. Gói Business (Dành cho Công ty vừa)
+- Chi phí triển khai: **22.000.000 VND**.
+- Bao gồm: Nạp không giới hạn tài liệu, phân quyền theo phòng ban, API kết nối Zalo OA / Website / Telegram, bảng thống kê câu hỏi khách hàng.
+- Hỗ trợ kỹ thuật & tinh chỉnh prompt trong 3 tháng đầu.
+
+## 3. Chính sách bảo mật dữ liệu
+- Tài liệu nội bộ của khách hàng được lưu trữ riêng biệt theo từng doanh nghiệp, không dùng để huấn luyện mô hình công khai.
+- Hỗ trợ tùy chọn chạy hoàn toàn offline trong mạng LAN nội bộ để đảm bảo bảo mật tuyệt đối.`
+      }
+    ];
+
+    const STOPWORDS = new Set(["la","cua","va","nhung","cac","gi","thi","ma","boi","nhu","voi","trong","tai","day","do","nay","gom","the","is","are","and","or","of","to","in","for"]);
+
+    function stripAccents(str) {
+      return str.replace(/đ/g, "d").replace(/Đ/g, "D").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function tokenize(str) {
+      const raw = (str.toLowerCase().match(/[0-9a-zA-Z\u00C0-\u1EF9]+/g) || []);
+      const seq = raw.map(t => stripAccents(t)).filter(t => t.length >= 2 && !STOPWORDS.has(t));
+      const out = [...seq];
+      for (let i = 0; i < seq.length - 1; i++) out.push(seq[i] + "_" + seq[i + 1]);
+      return out;
+    }
+
+    function chunkText(text, size = 650, overlap = 100) {
+      const paras = text.replace(/\r\n?/g, "\n").split(/\n{2,}/).map(s => s.trim()).filter(Boolean);
+      const chunks = [];
+      let cur = "";
+      for (const p of paras) {
+        const cand = cur ? cur + "\n\n" + p : p;
+        if (cand.length <= size) { cur = cand; }
+        else {
+          if (cur) chunks.push(cur);
+          const tail = cur && cur.length > overlap ? cur.slice(-overlap) : "";
+          cur = tail ? tail + "\n\n" + p : p;
+        }
+      }
+      if (cur) chunks.push(cur);
+      return chunks;
+    }
+
+    let docs = [...SAMPLE_DOCS];
+    let index = { chunks: [], idf: {}, vectors: [] };
+
+    function rebuildIndex() {
+      const chunks = [];
+      for (const d of docs) {
+        chunkText(d.text).forEach((txt, i) => chunks.push({ doc_name: d.name, chunk_id: i + 1, text: txt }));
+      }
+      const df = {};
+      const tokDocs = chunks.map(c => tokenize(c.text + " " + c.doc_name));
+      for (const toks of tokDocs) {
+        for (const t of new Set(toks)) df[t] = (df[t] || 0) + 1;
+      }
+      const N = chunks.length;
+      const idf = {};
+      for (const t of Object.keys(df)) idf[t] = Math.log((1 + N) / (1 + df[t])) + 1;
+
+      const vectors = tokDocs.map(toks => {
+        const counts = {};
+        for (const t of toks) counts[t] = (counts[t] || 0) + 1;
+        const vec = {};
+        let normSq = 0;
+        for (const [t, c] of Object.entries(counts)) {
+          const w = (1 + Math.log(c)) * (idf[t] || 1);
+          vec[t] = w;
+          normSq += w * w;
+        }
+        const norm = Math.sqrt(normSq) || 1;
+        for (const t of Object.keys(vec)) vec[t] /= norm;
+        return vec;
+      });
+      index = { chunks, idf, vectors };
+
+      document.getElementById("docCount").textContent = docs.length;
+      document.getElementById("docList").innerHTML = docs.map(d => {
+        const cnt = chunks.filter(c => c.doc_name === d.name).length;
+        return `<li class="doc-item"><span>${d.name}</span><span class="badge">${cnt} đoạn</span></li>`;
+      }).join("");
+    }
+
+    function search(query, topK = 4) {
+      const toks = tokenize(query);
+      if (!toks.length) return [];
+      const counts = {};
+      for (const t of toks) if (index.idf[t]) counts[t] = (counts[t] || 0) + 1;
+      const qVec = {};
+      let normSq = 0;
+      for (const [t, c] of Object.entries(counts)) {
+        const w = (1 + Math.log(c)) * index.idf[t];
+        qVec[t] = w;
+        normSq += w * w;
+      }
+      if (!normSq) return [];
+      const norm = Math.sqrt(normSq);
+      for (const t of Object.keys(qVec)) qVec[t] /= norm;
+
+      return index.chunks.map((chunk, i) => {
+        const dv = index.vectors[i];
+        let dot = 0;
+        for (const [t, w] of Object.entries(qVec)) if (dv[t]) dot += w * dv[t];
+        return { ...chunk, score: Number(dot.toFixed(4)) };
+      }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, topK);
+    }
+
+    function answerQuestion(q) {
+      const t0 = performance.now();
+      const hits = search(q, 4);
+      if (!hits.length || hits[0].score < 0.16) {
+        return {
+          answer: "Không tìm thấy thông tin phù hợp trong bộ tài liệu đã nạp. Vui lòng kiểm tra lại từ khóa hoặc nạp thêm tài liệu liên quan.",
+          citations: hits,
+          mode: "guardrail",
+          latency_ms: Math.round(performance.now() - t0)
+        };
+      }
+      const qSet = new Set(tokenize(q));
+      const topScore = hits[0].score;
+      const relHits = hits.filter(h => h.score >= topScore * 0.6);
+      const scored = [];
+      for (const h of relHits) {
+        const cite = `[${h.doc_name} #đoạn-${h.chunk_id}]`;
+        for (const rawLine of h.text.split("\n")) {
+          const line = rawLine.trim();
+          if (line.length < 8 || line.startsWith("# ")) continue;
+          const overlap = tokenize(line).filter(t => qSet.has(t)).length;
+          scored.push({ s: h.score * 1.5 + 0.08 * overlap, text: line.replace(/^[-*#\s]+/, ""), cite });
+        }
+      }
+      scored.sort((a, b) => b.s - a.s);
+      const chosen = [];
+      const seen = new Set();
+      for (const item of scored) {
+        if (seen.has(item.text)) continue;
+        seen.add(item.text);
+        chosen.push(`- ${item.text} ${item.cite}`);
+        if (chosen.length >= 6) break;
+      }
+      return {
+        answer: "Dựa trên tài liệu nội bộ đã nạp, thông tin phù hợp nhất là:\n" + chosen.join("\n"),
+        citations: hits,
+        mode: "browser-rag",
+        latency_ms: Math.round(performance.now() - t0)
+      };
+    }
+
+    function askSample(q) {
+      document.getElementById("questionInput").value = q;
+      handleAsk(new Event("submit"));
+    }
+
+    function handleAsk(e) {
+      e.preventDefault();
+      const inp = document.getElementById("questionInput");
+      const q = inp.value.trim();
+      if (!q) return;
+      inp.value = "";
+      appendMsg(q, "user");
+      appendBot(answerQuestion(q));
+    }
+
+    function appendMsg(text, cls) {
+      const box = document.getElementById("chatBox");
+      const div = document.createElement("div");
+      div.className = "msg " + cls;
+      div.textContent = text;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function appendBot(data) {
+      const box = document.getElementById("chatBox");
+      const div = document.createElement("div");
+      div.className = "msg bot";
+      div.textContent = data.answer;
+
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      meta.textContent = `Mode: ${data.mode} | Latency: ${data.latency_ms} ms`;
+      div.appendChild(meta);
+
+      if (data.citations && data.citations.length) {
+        const det = document.createElement("details");
+        const sum = document.createElement("summary");
+        sum.textContent = `Xem ${data.citations.length} đoạn tài liệu trích dẫn`;
+        det.appendChild(sum);
+        data.citations.forEach(c => {
+          const item = document.createElement("div");
+          item.className = "cite";
+          item.textContent = `[${c.doc_name} #đoạn-${c.chunk_id} | score=${c.score}] ${c.text}`;
+          det.appendChild(item);
+        });
+        div.appendChild(det);
+      }
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    async function loadUserFiles() {
+      const inp = document.getElementById("fileInput");
+      const status = document.getElementById("uploadStatus");
+      if (!inp.files.length) { status.textContent = "Hãy chọn ít nhất 1 file."; return; }
+      for (const f of inp.files) {
+        const txt = await f.text();
+        docs = docs.filter(d => d.name !== f.name);
+        docs.push({ name: f.name, text: txt });
+      }
+      rebuildIndex();
+      status.textContent = `Đã nạp ${inp.files.length} file. Tổng ${index.chunks.length} đoạn.`;
+    }
+
+    rebuildIndex();
+  </script>
+</body>
+</html>

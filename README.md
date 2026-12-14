@@ -1,6 +1,6 @@
 # AI / Data Science / Data Analyst Daily Radar
 
-> Cập nhật tự động hằng ngày từ **Hugging Face** & **Kaggle** | Lần cập nhật gần nhất: `2026-12-14 14:47:53 ICT`
+> Cập nhật tự động hằng ngày từ **Hugging Face** & **Kaggle** | Lần cập nhật gần nhất: `2026-12-14 15:08:21 ICT`
 
 ## Thống kê hôm nay
 
@@ -30,7 +30,8 @@
 
 ## Dự án đang triển khai
 
-- [**Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp (Enterprise RAG MVP)**](projects/rag-chatbot/README.md): Nạp tài liệu nội bộ (`.txt`, `.md`, `.csv`, `.json`, `.docx`, `.pdf`), tìm kiếm tiếng Việt có dấu & không dấu, trả lời kèm trích dẫn nguồn và giao diện Web/API (sẵn sàng deploy lên Hugging Face Spaces).
+- [**Web Demo chạy trực tiếp trên GitHub Pages**](https://kevintan1511.github.io/AI_chatbot_enterprise-RAG/) (mã nguồn tại [`docs/index.html`](docs/index.html) — bật trong GitHub *Settings -> Pages -> Branch: `main` / `/docs`*). 
+- [**Chatbot Hỏi Đáp Tài Liệu Doanh Nghiệp (Enterprise RAG MVP - Python Flask)**](projects/rag-chatbot/README.md): Nạp tài liệu nội bộ (`.txt`, `.md`, `.csv`, `.json`, `.docx`, `.pdf`), tìm kiếm tiếng Việt có dấu & không dấu, trả lời kèm trích dẫn nguồn và giao diện Web/API (sẵn sàng deploy lên Hugging Face Spaces).
 
 ## Cách chạy thủ công trên máy
 
