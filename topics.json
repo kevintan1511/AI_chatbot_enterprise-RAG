@@ -1,0 +1,82 @@
+{
+  "max_items_per_query": 5,
+  "roles": {
+    "AI_ENGINEER": [
+      {
+        "topic": "rag-chatbot",
+        "queries": [
+          "rag",
+          "embedding",
+          "document-qa"
+        ],
+        "product": "Chatbot hoi dap tai lieu / RAG doanh nghiep"
+      },
+      {
+        "topic": "vietnamese-ai",
+        "queries": [
+          "vietnamese",
+          "ocr",
+          "speech-recognition"
+        ],
+        "product": "Trich xuat chung tu OCR & AI tieng Viet"
+      },
+      {
+        "topic": "llm-agent",
+        "queries": [
+          "function-calling",
+          "agent",
+          "lora"
+        ],
+        "product": "AI Agent tu dong hoa & fine-tune nhe"
+      }
+    ],
+    "DATA_SCIENCE": [
+      {
+        "topic": "forecasting",
+        "queries": [
+          "forecasting",
+          "time-series",
+          "demand"
+        ],
+        "product": "Du bao doanh thu & ton kho"
+      },
+      {
+        "topic": "fraud-churn-risk",
+        "queries": [
+          "fraud",
+          "churn",
+          "credit-scoring"
+        ],
+        "product": "Phat hien gian lan & du doan roi bo"
+      },
+      {
+        "topic": "recommendation",
+        "queries": [
+          "recommendation",
+          "recommender"
+        ],
+        "product": "He thong goi y san pham"
+      }
+    ],
+    "DATA_ANALYST": [
+      {
+        "topic": "ecommerce-sales",
+        "queries": [
+          "ecommerce",
+          "retail",
+          "sales"
+        ],
+        "product": "Dashboard doanh thu & hieu suat ban hang"
+      },
+      {
+        "topic": "customer-marketing",
+        "queries": [
+          "customer-segmentation",
+          "marketing",
+          "rfm"
+        ],
+        "product": "Phan khuc khach hang & toi uu Marketing ROI"
+      }
+    ]
+  }
+}

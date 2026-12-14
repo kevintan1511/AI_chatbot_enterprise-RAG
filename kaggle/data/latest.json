@@ -1,0 +1,2220 @@
+{
+  "updated_at": "2026-12-14 14:04:42 ICT",
+  "count": 124,
+  "items": [
+    {
+      "uid": "KAGGLE_DATASET:humansintheloop/arabic-documents-ocr-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Arabic Documents OCR Dataset (humansintheloop/arabic-documents-ocr-dataset)",
+      "summary": "10K images that are further classified into 12 classes (Invoices, Books, etc.)",
+      "downloads": 46413,
+      "score": 43,
+      "tags": [
+        "global",
+        "business",
+        "image",
+        "text",
+        "middle east",
+        "arabic"
+      ],
+      "url": "https://www.kaggle.com/datasets/humansintheloop/arabic-documents-ocr-dataset",
+      "updated_at": "2023-06-07T07:25:27.05Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:dmitrybabko/speech-emotion-recognition-en",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Speech Emotion Recognition (en) (dmitrybabko/speech-emotion-recognition-en)",
+      "summary": "Contains 4 most popular datasets: Crema, Savee, Tess, Ravee",
+      "downloads": 21614,
+      "score": 159,
+      "tags": [
+        "music",
+        "art",
+        "united states",
+        "europe",
+        "categorical",
+        "audio"
+      ],
+      "url": "https://www.kaggle.com/datasets/dmitrybabko/speech-emotion-recognition-en",
+      "updated_at": "2021-01-25T12:59:50.12Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:nishantdahal/ntl-handwriting-blend",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "NTL two-stage LoRA part two (nishantdahal/ntl-handwriting-blend)",
+      "summary": "Qwen3-14B and Qwen2.5-14B LoRAs, a DeBERTa and 75,783 public passages",
+      "downloads": 14018,
+      "score": 18,
+      "tags": [
+        "nlp",
+        "text classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/nishantdahal/ntl-handwriting-blend",
+      "updated_at": "2026-10-23T02:17:46.923Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:dmitriigluzdov/gemma-4-serving-and-lora-verification-kit",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Gemma 4 Serving and LoRA Verification Kit (dmitriigluzdov/gemma-4-serving-and-lora-verification-kit)",
+      "summary": "LoRA training trajectories in the competition format, plus serving checks",
+      "downloads": 12889,
+      "score": 19,
+      "tags": [
+        "science and technology",
+        "artificial intelligence",
+        "computer science",
+        "software"
+      ],
+      "url": "https://www.kaggle.com/datasets/dmitriigluzdov/gemma-4-serving-and-lora-verification-kit",
+      "updated_at": "2026-11-07T11:53:31.997Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:preatcher/standard-ocr-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "standard OCR dataset  (preatcher/standard-ocr-dataset)",
+      "summary": "Optical Character Recognition Dataset containing Various Fonts and Style",
+      "downloads": 9102,
+      "score": 86,
+      "tags": [
+        "categorical",
+        "computer science",
+        "computer vision",
+        "data analytics",
+        "classification",
+        "image"
+      ],
+      "url": "https://www.kaggle.com/datasets/preatcher/standard-ocr-dataset",
+      "updated_at": "2021-10-07T15:48:13.043Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ssarkar445/handwriting-recognitionocr",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Handwriting Recognition(OCR) (ssarkar445/handwriting-recognitionocr)",
+      "summary": "Transcriptions of 400,000 handwritten names (OCR).",
+      "downloads": 8280,
+      "score": 60,
+      "tags": [
+        "education",
+        "classification",
+        "image"
+      ],
+      "url": "https://www.kaggle.com/datasets/ssarkar445/handwriting-recognitionocr",
+      "updated_at": "2021-01-06T14:56:26.487Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:trainingdatapro/ocr-receipts-text-detection",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "OCR Receipts Text Detection - retail dataset (trainingdatapro/ocr-receipts-text-detection)",
+      "summary": "Photos of the receipts and text detection - ocr dataset",
+      "downloads": 8020,
+      "score": 85,
+      "tags": [
+        "business",
+        "image",
+        "retail and shopping",
+        "object detection",
+        "image-to-text"
+      ],
+      "url": "https://www.kaggle.com/datasets/trainingdatapro/ocr-receipts-text-detection",
+      "updated_at": "2023-09-18T14:03:30.113Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:swatikhedekar/exploratory-data-analysis-on-netflix-data",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Netflix - Exploratory Data Analysis  (swatikhedekar/exploratory-data-analysis-on-netflix-data)",
+      "summary": "EDA on Netflix movie & TV shows Dataset",
+      "downloads": 7223,
+      "score": 82,
+      "tags": [
+        "websites",
+        "arts and entertainment",
+        "movies and tv shows",
+        "exploratory data analysis",
+        "python"
+      ],
+      "url": "https://www.kaggle.com/datasets/swatikhedekar/exploratory-data-analysis-on-netflix-data",
+      "updated_at": "2023-04-27T11:21:30.123Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:raykkretzschmar/kaggriculture-reference-agents",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Kaggriculture Reference Agents (raykkretzschmar/kaggriculture-reference-agents)",
+      "summary": "Ten documented opponent agents as a skill ladder for Kaggriculture",
+      "downloads": 6288,
+      "score": 35,
+      "tags": [
+        "games",
+        "education",
+        "beginner",
+        "simulations",
+        "python"
+      ],
+      "url": "https://www.kaggle.com/datasets/raykkretzschmar/kaggriculture-reference-agents",
+      "updated_at": "2026-08-17T06:00:33.007Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:utkarshsaxenadn/facenet-keras",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "FaceNet | Keras (utkarshsaxenadn/facenet-keras)",
+      "summary": "Face Recognition with FaceNet : A Unified Embedding for Face Recognition.",
+      "downloads": 5125,
+      "score": 64,
+      "tags": [
+        "computer science",
+        "pre-trained model"
+      ],
+      "url": "https://www.kaggle.com/datasets/utkarshsaxenadn/facenet-keras",
+      "updated_at": "2023-03-10T23:06:38.623Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:tapakah68/emotions-on-audio-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Speech Emotion Recognition Voice Dataset (tapakah68/emotions-on-audio-dataset)",
+      "summary": "The same english text spoken with four different emotions - voice dataset",
+      "downloads": 4653,
+      "score": 42,
+      "tags": [
+        "languages",
+        "neuroscience",
+        "people",
+        "audio"
+      ],
+      "url": "https://www.kaggle.com/datasets/tapakah68/emotions-on-audio-dataset",
+      "updated_at": "2023-08-01T15:51:26.513Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:evangower/valorant-esports-top-earnings",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Valorant Esports  (evangower/valorant-esports-top-earnings)",
+      "summary": "Best players and teams within the competitive Valorant esports landscape",
+      "downloads": 4579,
+      "score": 78,
+      "tags": [
+        "arts and entertainment",
+        "games",
+        "video games",
+        "sports",
+        "text"
+      ],
+      "url": "https://www.kaggle.com/datasets/evangower/valorant-esports-top-earnings",
+      "updated_at": "2022-04-11T14:33:48.067Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:iezepov/gensim-embeddings-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Gensim Word Embeddings (iezepov/gensim-embeddings-dataset)",
+      "summary": "Gensim models for popular word embeddings",
+      "downloads": 4023,
+      "score": 60,
+      "tags": [
+        "computer science"
+      ],
+      "url": "https://www.kaggle.com/datasets/iezepov/gensim-embeddings-dataset",
+      "updated_at": "2019-06-19T18:53:24.743Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:openai/browsecomp-a-benchmark-for-browsing-agents",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "BrowseComp: A Benchmark for Browsing Agents (openai/browsecomp-a-benchmark-for-browsing-agents)",
+      "summary": "",
+      "downloads": 3946,
+      "score": 430,
+      "tags": [],
+      "url": "https://www.kaggle.com/datasets/openai/browsecomp-a-benchmark-for-browsing-agents",
+      "updated_at": "2025-06-11T22:01:02.797Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:harieh/ocr-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "OCR-Dataset (harieh/ocr-dataset)",
+      "summary": "Contains alphanumeric english (62 classes) character - 2.1L+ images in total",
+      "downloads": 3081,
+      "score": 14,
+      "tags": [
+        "business"
+      ],
+      "url": "https://www.kaggle.com/datasets/harieh/ocr-dataset",
+      "updated_at": "2023-06-05T15:26:25.677Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:rhtsingh/130k-images-512x512-universal-image-embeddings",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "130k Images (512x512) - Universal Image Embeddings (rhtsingh/130k-images-512x512-universal-image-embeddings)",
+      "summary": "Create image representations that work across many visual domains",
+      "downloads": 3011,
+      "score": 83,
+      "tags": [
+        "beginner",
+        "intermediate",
+        "image",
+        "multiclass classification",
+        "retail and shopping"
+      ],
+      "url": "https://www.kaggle.com/datasets/rhtsingh/130k-images-512x512-universal-image-embeddings",
+      "updated_at": "2022-07-31T09:11:28.01Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:chuneeb/ai-agent-cybersecurity-dataset-2026",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "AI Agent Cybersecurity Dataset 2026 (chuneeb/ai-agent-cybersecurity-dataset-2026)",
+      "summary": "Comprehensive AI Agent, LLM, MCP & Autonomous System Security Dataset",
+      "downloads": 2658,
+      "score": 30,
+      "tags": [
+        "artificial intelligence",
+        "computer science",
+        "classification",
+        "ml ethics",
+        "cyber security"
+      ],
+      "url": "https://www.kaggle.com/datasets/chuneeb/ai-agent-cybersecurity-dataset-2026",
+      "updated_at": "2026-06-25T17:20:43.15Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:anmolkumar/glove-embeddings",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Glove Embeddings (anmolkumar/glove-embeddings)",
+      "summary": "Pre-trained word vectors",
+      "downloads": 2238,
+      "score": 32,
+      "tags": [
+        "computer science",
+        "internet",
+        "software",
+        "nlp"
+      ],
+      "url": "https://www.kaggle.com/datasets/anmolkumar/glove-embeddings",
+      "updated_at": "2020-09-13T00:43:48.343Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mostafaabdlhamed/speech-signal-features",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "speech recognition features  (mostafaabdlhamed/speech-signal-features)",
+      "summary": "",
+      "downloads": 1870,
+      "score": 13,
+      "tags": [
+        "earth and nature"
+      ],
+      "url": "https://www.kaggle.com/datasets/mostafaabdlhamed/speech-signal-features",
+      "updated_at": "2023-07-01T03:39:46.73Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:kcwaghmarewaghmare/indian-music-raga",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Indian Music Raga (kcwaghmarewaghmare/indian-music-raga)",
+      "summary": "North Indian Music Raga",
+      "downloads": 1863,
+      "score": 28,
+      "tags": [],
+      "url": "https://www.kaggle.com/datasets/kcwaghmarewaghmare/indian-music-raga",
+      "updated_at": "2021-03-16T11:43:26.393Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:msjahid/colorado-motor-vehicle-sales-data",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Colorado Motor Vehicle Sales Data (msjahid/colorado-motor-vehicle-sales-data)",
+      "summary": "Monthly and annual sales figures for new and used motor vehicles in Colorado",
+      "downloads": 1659,
+      "score": 84,
+      "tags": [
+        "business",
+        "automobiles and vehicles",
+        "exploratory data analysis"
+      ],
+      "url": "https://www.kaggle.com/datasets/msjahid/colorado-motor-vehicle-sales-data",
+      "updated_at": "2024-05-21T10:42:34.883Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:henriupton/protbert-embeddings-for-cafa5",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "ProtBERT Embeddings for CAFA5 (henriupton/protbert-embeddings-for-cafa5)",
+      "summary": "ProtBERT Vector Embeddings for Protein Sequences",
+      "downloads": 1591,
+      "score": 73,
+      "tags": [
+        "genetics",
+        "earth and nature",
+        "biology",
+        "computer science",
+        "programming",
+        "nlp",
+        "deep learning",
+        "transformers"
+      ],
+      "url": "https://www.kaggle.com/datasets/henriupton/protbert-embeddings-for-cafa5",
+      "updated_at": "2023-05-05T08:58:22.767Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:cracc97/features",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "MFCCs for Speech Emotion Recognition (cracc97/features)",
+      "summary": "58 MFCCs values per emotion, dataset divided by gender",
+      "downloads": 1502,
+      "score": 18,
+      "tags": [
+        "signal processing",
+        "nlp",
+        "time series analysis",
+        "cnn",
+        "multiclass classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/cracc97/features",
+      "updated_at": "2021-02-13T18:05:08.413Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:haitranquangofficial/vietnamese-online-news-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Vietnamese Online News Dataset (haitranquangofficial/vietnamese-online-news-dataset)",
+      "summary": "A dataset that consists of 150K+ news articles from 25 different sources",
+      "downloads": 1393,
+      "score": 12,
+      "tags": [
+        "earth and nature",
+        "exploratory data analysis",
+        "nlp",
+        "feature engineering",
+        "text",
+        "news"
+      ],
+      "url": "https://www.kaggle.com/datasets/haitranquangofficial/vietnamese-online-news-dataset",
+      "updated_at": "2022-08-01T02:31:00.39Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:iambestfeeder/10000-vietnamese-books",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "10000 Vietnamese Books (iambestfeeder/10000-vietnamese-books)",
+      "summary": "10000 Vietnamese Books from 195x",
+      "downloads": 1385,
+      "score": 35,
+      "tags": [
+        "literature"
+      ],
+      "url": "https://www.kaggle.com/datasets/iambestfeeder/10000-vietnamese-books",
+      "updated_at": "2023-03-25T23:42:19.893Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:beatsprom/agentic-tool-use-and-multi-api-orchestration-2026",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Agentic Tool-Use & Multi-API Orchestration 2026 (beatsprom/agentic-tool-use-and-multi-api-orchestration-2026)",
+      "summary": "10,000 Function Calling SFT/DPO Pairs for Qwen-2.5, Llama-3.3 & DeepSeek",
+      "downloads": 1158,
+      "score": 9,
+      "tags": [
+        "artificial intelligence",
+        "programming",
+        "software",
+        "nlp"
+      ],
+      "url": "https://www.kaggle.com/datasets/beatsprom/agentic-tool-use-and-multi-api-orchestration-2026",
+      "updated_at": "2026-09-04T12:36:50.887Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:phamtheds/news-dataset-vietnameses",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "News Dataset Vietnameses (phamtheds/news-dataset-vietnameses)",
+      "summary": "News Dataset Vietnameses Crawl From Báo Lao Động",
+      "downloads": 1130,
+      "score": 16,
+      "tags": [
+        "news"
+      ],
+      "url": "https://www.kaggle.com/datasets/phamtheds/news-dataset-vietnameses",
+      "updated_at": "2022-05-29T16:28:45.75Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:harrywang/acquired-podcast-transcripts-and-rag-evaluation",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Acquired Podcast Transcripts and RAG Evaluation (harrywang/acquired-podcast-transcripts-and-rag-evaluation)",
+      "summary": "LLM RAG Evaluation with Human-Generated Q&A",
+      "downloads": 1111,
+      "score": 24,
+      "tags": [
+        "arts and entertainment",
+        "business",
+        "law",
+        "artificial intelligence",
+        "nlp",
+        "data analytics",
+        "text"
+      ],
+      "url": "https://www.kaggle.com/datasets/harrywang/acquired-podcast-transcripts-and-rag-evaluation",
+      "updated_at": "2024-05-31T18:48:38.803Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:lucaznguyenofficial/vietnamese-job-posting-vietnamese-version",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Vietnamese Job Posting - Vietnamese Version (lucaznguyenofficial/vietnamese-job-posting-vietnamese-version)",
+      "summary": "Detail Vietnamese job posting information",
+      "downloads": 1037,
+      "score": 114,
+      "tags": [
+        "business"
+      ],
+      "url": "https://www.kaggle.com/datasets/lucaznguyenofficial/vietnamese-job-posting-vietnamese-version",
+      "updated_at": "2023-05-08T18:49:30.463Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ashishbadal18/32000-songs-ragas-mental-health-classification",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "32000 Songs, Ragas , Mental Health Classification (ashishbadal18/32000-songs-ragas-mental-health-classification)",
+      "summary": "Exploring song audio features, ragas, and emotions linked to mental health",
+      "downloads": 807,
+      "score": 31,
+      "tags": [
+        "music",
+        "mental health",
+        "exploratory data analysis",
+        "classification",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/ashishbadal18/32000-songs-ragas-mental-health-classification",
+      "updated_at": "2025-12-21T17:57:34.52Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:saibhossain/rag-practice",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "RAG-Practice (saibhossain/rag-practice)",
+      "summary": "Multi-domain research paper PDFs for building and evaluating Retrieval-Augmented",
+      "downloads": 757,
+      "score": 10,
+      "tags": [
+        "research",
+        "artificial intelligence",
+        "text"
+      ],
+      "url": "https://www.kaggle.com/datasets/saibhossain/rag-practice",
+      "updated_at": "2026-04-05T17:40:30.47Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:deep262003/cricket",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "LangChain Dataset For RAG (deep262003/cricket)",
+      "summary": "For practicing data loader for RAG",
+      "downloads": 677,
+      "score": 10,
+      "tags": [
+        "beginner",
+        "multimodal"
+      ],
+      "url": "https://www.kaggle.com/datasets/deep262003/cricket",
+      "updated_at": "2026-07-31T13:25:02.703Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:eishatuzzuhra/ai-agent-adoption-and-workplaceproductivity20242026",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "AI Agent Adoption & WorkplaceProductivity2024–2026 (eishatuzzuhra/ai-agent-adoption-and-workplaceproductivity20242026)",
+      "summary": "AI Agents & Workplace Productivity: Complete EDA and Machine Learning Analysis",
+      "downloads": 592,
+      "score": 13,
+      "tags": [
+        "data cleaning",
+        "data visualization",
+        "data analytics",
+        "feature engineering",
+        "regression"
+      ],
+      "url": "https://www.kaggle.com/datasets/eishatuzzuhra/ai-agent-adoption-and-workplaceproductivity20242026",
+      "updated_at": "2026-10-03T06:38:56.397Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:yousefsaeedian/a-new-benchmark-for-financial-question-answering",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "A New Benchmark for Financial Question Answering (yousefsaeedian/a-new-benchmark-for-financial-question-answering)",
+      "summary": "Financial Question Answering",
+      "downloads": 428,
+      "score": 48,
+      "tags": [
+        "finance",
+        "computer science"
+      ],
+      "url": "https://www.kaggle.com/datasets/yousefsaeedian/a-new-benchmark-for-financial-question-answering",
+      "updated_at": "2024-05-13T05:09:46.553Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:umarbutler/open-australian-legal-qa",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Open Australian Legal QA (umarbutler/open-australian-legal-qa)",
+      "summary": "The first open dataset of Australian legal questions and answers.",
+      "downloads": 411,
+      "score": 14,
+      "tags": [
+        "australia",
+        "earth and nature",
+        "government",
+        "law",
+        "computer science",
+        "programming",
+        "text generation",
+        "question answering"
+      ],
+      "url": "https://www.kaggle.com/datasets/umarbutler/open-australian-legal-qa",
+      "updated_at": "2023-11-18T10:52:17.437Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:shanza30/ai-caller-agent",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "AI Restaurant Calling Agent (shanza30/ai-caller-agent)",
+      "summary": "Synthetic dataset for restaurant calls, orders, reservations, and queries",
+      "downloads": 380,
+      "score": 21,
+      "tags": [
+        "nlp",
+        "pytorch",
+        "text classification",
+        "speech-to-text",
+        "synthetic"
+      ],
+      "url": "https://www.kaggle.com/datasets/shanza30/ai-caller-agent",
+      "updated_at": "2026-06-03T15:13:44.44Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:thedevastator/ai-chatbot-conversational-data",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Glaive Function Calling V2 (thedevastator/ai-chatbot-conversational-data)",
+      "summary": "A Knowledge Base for Trainable Natural Language Processing",
+      "downloads": 353,
+      "score": 14,
+      "tags": [
+        "video games",
+        "earth and nature",
+        "artificial intelligence",
+        "nlp",
+        "data visualization"
+      ],
+      "url": "https://www.kaggle.com/datasets/thedevastator/ai-chatbot-conversational-data",
+      "updated_at": "2023-11-24T17:21:40.01Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ngwkhai/vietnamese-diacritics-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Vietnamese Diacritics Dataset (ngwkhai/vietnamese-diacritics-dataset)",
+      "summary": "A dataset for restoring Vietnamese diacritics in text processing tasks",
+      "downloads": 345,
+      "score": 11,
+      "tags": [
+        "nlp",
+        "data analytics",
+        "deep learning",
+        "lstm",
+        "vietnamese"
+      ],
+      "url": "https://www.kaggle.com/datasets/ngwkhai/vietnamese-diacritics-dataset",
+      "updated_at": "2025-06-18T04:21:39.327Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:warcoder/sanskrit-speech-recognition",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "vietnamese-ai",
+      "title": "Sanskrit Speech Recognition (warcoder/sanskrit-speech-recognition)",
+      "summary": "Shrutilipi ASR corpus Sanskrit",
+      "downloads": 310,
+      "score": 31,
+      "tags": [
+        "music",
+        "beginner",
+        "intermediate",
+        "advanced",
+        "audio",
+        "sanskrit"
+      ],
+      "url": "https://www.kaggle.com/datasets/warcoder/sanskrit-speech-recognition",
+      "updated_at": "2023-08-18T13:31:09.493Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:yogeshm01/indian-legal-qa-dataset-10k-questions",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Indian Legal QA Dataset (10K+ Questions) (yogeshm01/indian-legal-qa-dataset-10k-questions)",
+      "summary": "10K+ Indian Supreme Court legal QA pairs for NLP & RAG ⭐",
+      "downloads": 269,
+      "score": 23,
+      "tags": [
+        "crime",
+        "law",
+        "nlp",
+        "question answering",
+        "benchmark"
+      ],
+      "url": "https://www.kaggle.com/datasets/yogeshm01/indian-legal-qa-dataset-10k-questions",
+      "updated_at": "2026-07-20T15:22:48.263Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:datascikhan/llm-rag-hallucination-and-faithfulness-benchmark",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "LLM RAG Hallucination Dataset (datascikhan/llm-rag-hallucination-and-faithfulness-benchmark)",
+      "summary": "𝗖𝗮𝗻 𝗔𝗜 𝗞𝗻𝗼𝘄 𝗪𝗵𝗲𝗻 𝗜𝘁’𝘀 𝗪𝗿𝗼𝗻𝗴? 🔍",
+      "downloads": 263,
+      "score": 13,
+      "tags": [
+        "artificial intelligence",
+        "exploratory data analysis",
+        "nlp",
+        "data analytics",
+        "deep learning"
+      ],
+      "url": "https://www.kaggle.com/datasets/datascikhan/llm-rag-hallucination-and-faithfulness-benchmark",
+      "updated_at": "2026-08-23T21:54:05.227Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:serhiikharchuk/mistral-nemo-instruct-2407",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Mistral-Nemo-Instruct-2407 (serhiikharchuk/mistral-nemo-instruct-2407)",
+      "summary": "Mistral Nemo 12.2b Instruct 2407 BF16",
+      "downloads": 228,
+      "score": 23,
+      "tags": [
+        "ukrainian"
+      ],
+      "url": "https://www.kaggle.com/datasets/serhiikharchuk/mistral-nemo-instruct-2407",
+      "updated_at": "2024-09-02T09:47:30.23Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:beatsprom/agentic-tool-use-and-function-calling-suite-2026",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Agentic Tool-Use & Function Calling Suite (2026) (beatsprom/agentic-tool-use-and-function-calling-suite-2026)",
+      "summary": "1,000 Production-Grade Tool Calling & Function Execution Rows across 20 Domains",
+      "downloads": 85,
+      "score": 1,
+      "tags": [
+        "artificial intelligence",
+        "computer science",
+        "programming",
+        "software",
+        "nlp"
+      ],
+      "url": "https://www.kaggle.com/datasets/beatsprom/agentic-tool-use-and-function-calling-suite-2026",
+      "updated_at": "2026-09-12T16:33:22.97Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:vafaeii/open-scilay",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "rag-chatbot",
+      "title": "Open-SciLay: Large-Scale Synthetic Document Layout (vafaeii/open-scilay)",
+      "summary": "Large-scale dataset for Robust OCR, Layout Analysis, and VLM Pre-trainin",
+      "downloads": 80,
+      "score": 31,
+      "tags": [
+        "computer vision",
+        "image",
+        "text",
+        "image-to-text",
+        "synthetic"
+      ],
+      "url": "https://www.kaggle.com/datasets/vafaeii/open-scilay",
+      "updated_at": "2026-02-18T04:51:14.797Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:soniciumquantumlab/function-calling-banking",
+      "source": "KAGGLE_DATASET",
+      "role": "AI_ENGINEER",
+      "topic": "llm-agent",
+      "title": "Function-Calling SFT: Banking Tools (soniciumquantumlab/function-calling-banking)",
+      "summary": "77K synthetic banking tool-use examples for LLM agents",
+      "downloads": 34,
+      "score": 0,
+      "tags": [
+        "banking",
+        "artificial intelligence",
+        "software",
+        "nlp",
+        "text generation"
+      ],
+      "url": "https://www.kaggle.com/datasets/soniciumquantumlab/function-calling-banking",
+      "updated_at": "2026-11-18T23:20:11.813Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:vjchoudhary7/customer-segmentation-tutorial-in-python",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Mall Customer Segmentation Data (vjchoudhary7/customer-segmentation-tutorial-in-python)",
+      "summary": "Market Basket Analysis",
+      "downloads": 343765,
+      "score": 2194,
+      "tags": [
+        "business",
+        "clustering",
+        "investing"
+      ],
+      "url": "https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python",
+      "updated_at": "2018-08-11T07:23:02.83Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:karkavelrajaj/amazon-sales-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Amazon Sales Dataset (karkavelrajaj/amazon-sales-dataset)",
+      "summary": "This dataset is having the data of 1K+ Amazon Product's Ratings and Reviews",
+      "downloads": 316214,
+      "score": 1910,
+      "tags": [
+        "business",
+        "exploratory data analysis",
+        "data visualization",
+        "data analytics",
+        "retail and shopping",
+        "ratings and reviews"
+      ],
+      "url": "https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset",
+      "updated_at": "2023-01-17T06:21:15.45Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:rohitsahoo/sales-forecasting",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Superstore Sales Dataset (rohitsahoo/sales-forecasting)",
+      "summary": "Predict Sales using Time Series",
+      "downloads": 252245,
+      "score": 1401,
+      "tags": [
+        "earth and nature",
+        "clothing and accessories",
+        "business",
+        "computer science"
+      ],
+      "url": "https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting",
+      "updated_at": "2020-09-11T15:40:14.483Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mohammadtalib786/retail-sales-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Retail Sales Dataset (mohammadtalib786/retail-sales-dataset)",
+      "summary": "Unveiling Retail Trends: A Dive into Sales Patterns and Customer Profiles",
+      "downloads": 128381,
+      "score": 734,
+      "tags": [
+        "earth and nature",
+        "business",
+        "beginner",
+        "exploratory data analysis",
+        "text",
+        "data storytelling"
+      ],
+      "url": "https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset",
+      "updated_at": "2023-08-22T18:33:09.17Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:janiobachmann/bank-marketing-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Bank Marketing Dataset (janiobachmann/bank-marketing-dataset)",
+      "summary": "Predicting Term Deposit Suscriptions",
+      "downloads": 122459,
+      "score": 701,
+      "tags": [
+        "finance",
+        "classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset",
+      "updated_at": "2017-11-12T19:20:01.137Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:manjeetsingh/retaildataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Retail Data Analytics (manjeetsingh/retaildataset)",
+      "summary": "Historical sales data from 45 stores",
+      "downloads": 115335,
+      "score": 1149,
+      "tags": [
+        "clothing and accessories",
+        "business",
+        "retail and shopping",
+        "investing"
+      ],
+      "url": "https://www.kaggle.com/datasets/manjeetsingh/retaildataset",
+      "updated_at": "2017-09-01T03:03:57.38Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mikhail1681/walmart-sales",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Walmart Sales (mikhail1681/walmart-sales)",
+      "summary": "Factors influencing sales of a large retailer",
+      "downloads": 110659,
+      "score": 956,
+      "tags": [
+        "business",
+        "economics",
+        "data analytics",
+        "linear regression",
+        "food"
+      ],
+      "url": "https://www.kaggle.com/datasets/mikhail1681/walmart-sales",
+      "updated_at": "2024-06-06T07:36:51.367Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mkechinov/ecommerce-behavior-data-from-multi-category-store",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "eCommerce behavior data from multi category store (mkechinov/ecommerce-behavior-data-from-multi-category-store)",
+      "summary": "This dataset contains 285 million users' events from eCommerce website",
+      "downloads": 89557,
+      "score": 921,
+      "tags": [
+        "real estate",
+        "recommender systems",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store",
+      "updated_at": "2019-12-09T20:43:39.273Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ihelon/coffee-sales",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Coffee Sales (ihelon/coffee-sales)",
+      "summary": "Coffee sales in a vending machine",
+      "downloads": 81712,
+      "score": 761,
+      "tags": [
+        "business",
+        "beginner",
+        "data visualization",
+        "time series analysis",
+        "tabular",
+        "retail and shopping"
+      ],
+      "url": "https://www.kaggle.com/datasets/ihelon/coffee-sales",
+      "updated_at": "2025-03-25T10:20:05.3Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:jackdaoud/marketing-data",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Marketing Analytics (jackdaoud/marketing-data)",
+      "summary": "Practice Exploratory and Statistical Analysis with Marketing Data",
+      "downloads": 76472,
+      "score": 763,
+      "tags": [
+        "business",
+        "marketing",
+        "exploratory data analysis",
+        "statistical analysis",
+        "regression"
+      ],
+      "url": "https://www.kaggle.com/datasets/jackdaoud/marketing-data",
+      "updated_at": "2022-03-06T23:34:23.433Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:henriqueyamahata/bank-marketing",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Bank Marketing (henriqueyamahata/bank-marketing)",
+      "summary": "source: https://archive.ics.uci.edu/ml/datasets/bank+marketing",
+      "downloads": 70574,
+      "score": 510,
+      "tags": [
+        "classification",
+        "xgboost",
+        "logistic regression",
+        "svm",
+        "multiclass classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/henriqueyamahata/bank-marketing",
+      "updated_at": "2018-06-06T15:19:35.95Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:rodsaldanha/arketing-campaign",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Marketing Campaign (rodsaldanha/arketing-campaign)",
+      "summary": "Boost the profit of a marketing campaign",
+      "downloads": 68820,
+      "score": 460,
+      "tags": [
+        "business",
+        "marketing",
+        "classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/rodsaldanha/arketing-campaign",
+      "updated_at": "2020-05-08T13:14:32.86Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:vinothkannaece/sales-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "sales dataset (vinothkannaece/sales-dataset)",
+      "summary": "This dataset represents synthetic sales data generated for practice purposes.",
+      "downloads": 56754,
+      "score": 291,
+      "tags": [
+        "categorical",
+        "business",
+        "exploratory data analysis",
+        "data visualization",
+        "data analytics",
+        "random forest"
+      ],
+      "url": "https://www.kaggle.com/datasets/vinothkannaece/sales-dataset",
+      "updated_at": "2025-02-18T05:13:42.943Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:yasserh/customer-segmentation-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Customer Segmentation Dataset (yasserh/customer-segmentation-dataset)",
+      "summary": "Unsupervised Learning Online Retail Customer Segmentation",
+      "downloads": 35767,
+      "score": 171,
+      "tags": [
+        "business",
+        "computer science",
+        "beginner",
+        "clustering",
+        "retail and shopping"
+      ],
+      "url": "https://www.kaggle.com/datasets/yasserh/customer-segmentation-dataset",
+      "updated_at": "2022-01-02T12:10:33.363Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ddosad/auto-sales-data",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Automobile Sales data (ddosad/auto-sales-data)",
+      "summary": "Auto Sales data for EDA & RFM Analysis",
+      "downloads": 33023,
+      "score": 301,
+      "tags": [
+        "automobiles and vehicles",
+        "beginner",
+        "exploratory data analysis",
+        "data visualization",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/ddosad/auto-sales-data",
+      "updated_at": "2023-11-18T12:36:41.297Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:vetrirah/customer",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Customer Segmentation (vetrirah/customer)",
+      "summary": "AV - Janatahack : Customer Segmentation",
+      "downloads": 28342,
+      "score": 211,
+      "tags": [
+        "business",
+        "automobiles and vehicles",
+        "classification",
+        "clustering",
+        "multiclass classification",
+        "gpu"
+      ],
+      "url": "https://www.kaggle.com/datasets/vetrirah/customer",
+      "updated_at": "2020-08-28T11:19:39.1Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:olistbr/marketing-funnel-olist",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Marketing Funnel by Olist (olistbr/marketing-funnel-olist)",
+      "summary": "8k leads, closed deals and connection to 100k orders",
+      "downloads": 23961,
+      "score": 342,
+      "tags": [
+        "business",
+        "finance",
+        "marketing",
+        "internet",
+        "data analytics"
+      ],
+      "url": "https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist",
+      "updated_at": "2018-11-16T14:00:20.677Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:roopacalistus/superstore",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Retail Supermarket (roopacalistus/superstore)",
+      "summary": "Supermarket store data",
+      "downloads": 22515,
+      "score": 165,
+      "tags": [
+        "united states",
+        "categorical",
+        "business",
+        "exploratory data analysis",
+        "retail and shopping"
+      ],
+      "url": "https://www.kaggle.com/datasets/roopacalistus/superstore",
+      "updated_at": "2022-11-01T05:48:24.03Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:kaushiksuresh147/customer-segmentation",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Customer Segmentation Classification (kaushiksuresh147/customer-segmentation)",
+      "summary": "Classify the customers into four segments",
+      "downloads": 22329,
+      "score": 187,
+      "tags": [
+        "business",
+        "internet",
+        "automobiles and vehicles",
+        "classification",
+        "multiclass classification",
+        "online communities"
+      ],
+      "url": "https://www.kaggle.com/datasets/kaushiksuresh147/customer-segmentation",
+      "updated_at": "2023-09-12T21:41:36.64Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:tunguz/online-retail",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Online Retail (tunguz/online-retail)",
+      "summary": "Online Retail Data Set",
+      "downloads": 18846,
+      "score": 138,
+      "tags": [
+        "retail and shopping"
+      ],
+      "url": "https://www.kaggle.com/datasets/tunguz/online-retail",
+      "updated_at": "2021-04-12T21:49:08.737Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:cclark/product-item-data",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "eCommerce Item Data (cclark/product-item-data)",
+      "summary": "500 SKUs and their descriptions. Great for content engine training!",
+      "downloads": 18766,
+      "score": 216,
+      "tags": [
+        "business",
+        "electronics",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/cclark/product-item-data",
+      "updated_at": "2016-08-18T00:32:54.173Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:abbas829/ecommerce-sales-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Ecommerce sales dataset (abbas829/ecommerce-sales-dataset)",
+      "summary": "retail transactions tracking customer demographics, product performance",
+      "downloads": 17949,
+      "score": 240,
+      "tags": [
+        "exploratory data analysis",
+        "data visualization",
+        "data analytics",
+        "retail and shopping",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/abbas829/ecommerce-sales-dataset",
+      "updated_at": "2026-07-03T00:59:03.347Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:saurabhshahane/ecommerce-text-classification",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Ecommerce Text Classification (saurabhshahane/ecommerce-text-classification)",
+      "summary": "Classify the objects based on their text description",
+      "downloads": 17320,
+      "score": 117,
+      "tags": [
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/saurabhshahane/ecommerce-text-classification",
+      "updated_at": "2023-10-09T14:01:29.687Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:fahadrehman07/retail-transaction-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "Retail Transaction Dataset (fahadrehman07/retail-transaction-dataset)",
+      "summary": "Retail Trends: A Deep Dive into Transactional Data",
+      "downloads": 12905,
+      "score": 202,
+      "tags": [
+        "clothing and accessories",
+        "business",
+        "finance",
+        "economics",
+        "retail and shopping"
+      ],
+      "url": "https://www.kaggle.com/datasets/fahadrehman07/retail-transaction-dataset",
+      "updated_at": "2024-05-01T10:05:25.143Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mmohaiminulislam/ecommerce-data-analysis",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "ecommerce-sales",
+      "title": "ECommerce Data Analysis (mmohaiminulislam/ecommerce-data-analysis)",
+      "summary": "Analysis the Total Ecommerce pipeline",
+      "downloads": 11369,
+      "score": 85,
+      "tags": [
+        "business",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/mmohaiminulislam/ecommerce-data-analysis",
+      "updated_at": "2024-01-01T02:04:35.787Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:abisheksudarshan/customer-segmentation",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Customer Segmentation (abisheksudarshan/customer-segmentation)",
+      "summary": "Multiclass Classification",
+      "downloads": 10875,
+      "score": 86,
+      "tags": [
+        "multiclass classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/abisheksudarshan/customer-segmentation",
+      "updated_at": "2023-08-25T10:12:20.753Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:meruvakodandasuraj/e-commerce-customer-behavior-and-sales-20202026",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "E-Commerce Customer Behavior & Sales 2020–2026 (meruvakodandasuraj/e-commerce-customer-behavior-and-sales-20202026)",
+      "summary": "25K orders & 8K customers across 14 categories with churn labels, RFM & sessions",
+      "downloads": 5519,
+      "score": 54,
+      "tags": [
+        "business",
+        "classification",
+        "regression",
+        "retail and shopping",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/meruvakodandasuraj/e-commerce-customer-behavior-and-sales-20202026",
+      "updated_at": "2026-04-22T15:58:06.76Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ilkeryildiz/online-retail-listing",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Online Retail List for RFM (ilkeryildiz/online-retail-listing)",
+      "summary": "Online Retail List for RFM",
+      "downloads": 3718,
+      "score": 66,
+      "tags": [
+        "marketing"
+      ],
+      "url": "https://www.kaggle.com/datasets/ilkeryildiz/online-retail-listing",
+      "updated_at": "2021-09-23T20:15:01.43Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mcarujo/customer-segmentation-rfm",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Customer Segmentation - RFM (Synthetic) (mcarujo/customer-segmentation-rfm)",
+      "summary": "A synthetic dataset for custormer segmentation.",
+      "downloads": 1284,
+      "score": 13,
+      "tags": [
+        "business"
+      ],
+      "url": "https://www.kaggle.com/datasets/mcarujo/customer-segmentation-rfm",
+      "updated_at": "2022-09-04T19:34:18.57Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:charmmyaeaung/raw-sales-dataset-for-rfm-customer-segmentation",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_ANALYST",
+      "topic": "customer-marketing",
+      "title": "Raw Sales Dataset for RFM Customer Segmentation (charmmyaeaung/raw-sales-dataset-for-rfm-customer-segmentation)",
+      "summary": "30,000 raw retail transactions across 100 customers and 5 regions.",
+      "downloads": 1097,
+      "score": 22,
+      "tags": [
+        "data cleaning",
+        "data visualization",
+        "data analytics",
+        "data storytelling",
+        "segmentation"
+      ],
+      "url": "https://www.kaggle.com/datasets/charmmyaeaung/raw-sales-dataset-for-rfm-customer-segmentation",
+      "updated_at": "2026-03-29T13:28:51.05Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:mlg-ulb/creditcardfraud",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Credit Card Fraud Detection (mlg-ulb/creditcardfraud)",
+      "summary": "Anonymized credit card transactions labeled as fraudulent or genuine",
+      "downloads": 1235238,
+      "score": 13675,
+      "tags": [
+        "crime",
+        "finance"
+      ],
+      "url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+      "updated_at": "2018-03-23T01:17:27.913Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:blastchar/telco-customer-churn",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Telco Customer Churn (blastchar/telco-customer-churn)",
+      "summary": "Focused customer retention programs",
+      "downloads": 652595,
+      "score": 4038,
+      "tags": [
+        "business"
+      ],
+      "url": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+      "updated_at": "2018-02-23T18:20:00.21Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:jessemostipak/hotel-booking-demand",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Hotel booking demand (jessemostipak/hotel-booking-demand)",
+      "summary": "From the paper: hotel booking demand datasets",
+      "downloads": 256536,
+      "score": 2883,
+      "tags": [
+        "social science",
+        "travel",
+        "hotels and accommodations",
+        "tidyverse"
+      ],
+      "url": "https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand",
+      "updated_at": "2020-02-13T01:27:20.8Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:ealaxi/paysim1",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Synthetic Financial Datasets For Fraud Detection (ealaxi/paysim1)",
+      "summary": "Synthetic datasets generated by the PaySim mobile money simulator",
+      "downloads": 169378,
+      "score": 1698,
+      "tags": [
+        "crime",
+        "finance"
+      ],
+      "url": "https://www.kaggle.com/datasets/ealaxi/paysim1",
+      "updated_at": "2017-04-03T08:40:34.403Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:arashnic/book-recommendation-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Book Recommendation Dataset (arashnic/book-recommendation-dataset)",
+      "summary": "Build state-of-the-art models for book recommendation system",
+      "downloads": 126729,
+      "score": 498,
+      "tags": [
+        "culture and humanities",
+        "literature",
+        "art",
+        "recommender systems",
+        "online communities"
+      ],
+      "url": "https://www.kaggle.com/datasets/arashnic/book-recommendation-dataset",
+      "updated_at": "2024-02-09T11:14:20.917Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:atharvaingle/crop-recommendation-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Crop Recommendation Dataset (atharvaingle/crop-recommendation-dataset)",
+      "summary": "Maximize agricultural yield by recommending appropriate crops",
+      "downloads": 117053,
+      "score": 699,
+      "tags": [
+        "agriculture",
+        "recommender systems",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset",
+      "updated_at": "2020-12-19T05:01:46.843Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:sumanthvrao/daily-climate-time-series-data",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Daily Climate time series data (sumanthvrao/daily-climate-time-series-data)",
+      "summary": "Daily climate data in the city of Delhi from 2013 to 2017",
+      "downloads": 111821,
+      "score": 573,
+      "tags": [
+        "earth and nature",
+        "atmospheric science",
+        "weather and climate",
+        "education"
+      ],
+      "url": "https://www.kaggle.com/datasets/sumanthvrao/daily-climate-time-series-data",
+      "updated_at": "2019-08-23T09:22:09.933Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:retailrocket/ecommerce-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Retailrocket recommender system dataset (retailrocket/ecommerce-dataset)",
+      "summary": "Ecommerce data: web events, item properties (with texts), category tree",
+      "downloads": 62367,
+      "score": 644,
+      "tags": [
+        "business",
+        "internet",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset",
+      "updated_at": "2022-11-08T16:03:10.607Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:shrutimechlearn/churn-modelling",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Churn Modelling (shrutimechlearn/churn-modelling)",
+      "summary": "classification data set",
+      "downloads": 55736,
+      "score": 292,
+      "tags": [
+        "categorical",
+        "clothing and accessories",
+        "business",
+        "finance",
+        "classification",
+        "binary classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling",
+      "updated_at": "2019-04-03T20:00:23.22Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:szrlee/stock-time-series-20050101-to-20171231",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "DJIA 30 Stock Time Series (szrlee/stock-time-series-20050101-to-20171231)",
+      "summary": "Historical stock data for DIJA 30 companies (2006-01-01 to 2018-01-01)",
+      "downloads": 48470,
+      "score": 312,
+      "tags": [
+        "business",
+        "finance",
+        "investing",
+        "news"
+      ],
+      "url": "https://www.kaggle.com/datasets/szrlee/stock-time-series-20050101-to-20171231",
+      "updated_at": "2018-01-03T08:29:18.933Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:radheshyamkollipara/bank-customer-churn",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Bank Customer Churn (radheshyamkollipara/bank-customer-churn)",
+      "summary": "Bank Customer Data for Customer Churn",
+      "downloads": 43335,
+      "score": 303,
+      "tags": [
+        "exploratory data analysis",
+        "data visualization",
+        "data analytics",
+        "classification",
+        "binary classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/radheshyamkollipara/bank-customer-churn",
+      "updated_at": "2023-04-28T16:32:01.277Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:anirudhchauhan/retail-store-inventory-forecasting-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Retail Store Inventory Forecasting Dataset (anirudhchauhan/retail-store-inventory-forecasting-dataset)",
+      "summary": "A synthetic dataset for practicing inventory management and demand forecasting.",
+      "downloads": 37436,
+      "score": 193,
+      "tags": [
+        "business",
+        "exploratory data analysis",
+        "data analytics",
+        "regression",
+        "pandas",
+        "python"
+      ],
+      "url": "https://www.kaggle.com/datasets/anirudhchauhan/retail-store-inventory-forecasting-dataset",
+      "updated_at": "2024-11-24T20:09:48.58Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:dhanushnarayananr/credit-card-fraud",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Credit Card Fraud  (dhanushnarayananr/credit-card-fraud)",
+      "summary": "Crack the model from credit card fraudster dataset.",
+      "downloads": 33887,
+      "score": 254,
+      "tags": [
+        "finance",
+        "classification",
+        "tabular",
+        "currencies and foreign exchange"
+      ],
+      "url": "https://www.kaggle.com/datasets/dhanushnarayananr/credit-card-fraud",
+      "updated_at": "2022-05-07T15:09:29.617Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:hernan4444/anime-recommendation-database-2020",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Anime Recommendation Database 2020 (hernan4444/anime-recommendation-database-2020)",
+      "summary": "Recommendation data from 320.0000 users and 16.000 animes at myanimelist.net",
+      "downloads": 28986,
+      "score": 528,
+      "tags": [
+        "arts and entertainment",
+        "recommender systems",
+        "japan",
+        "anime and manga"
+      ],
+      "url": "https://www.kaggle.com/datasets/hernan4444/anime-recommendation-database-2020",
+      "updated_at": "2021-07-13T19:26:08.217Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:shubh0799/churn-modelling",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Churn Modelling (shubh0799/churn-modelling)",
+      "summary": "Deep Learning Artificial Neural Network Used.",
+      "downloads": 28623,
+      "score": 245,
+      "tags": [
+        "biology",
+        "clothing and accessories",
+        "business",
+        "computer science",
+        "deep learning"
+      ],
+      "url": "https://www.kaggle.com/datasets/shubh0799/churn-modelling",
+      "updated_at": "2020-06-20T17:33:28.553Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:htagholdings/property-sales",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "House Property Sales Time Series (htagholdings/property-sales)",
+      "summary": "What model will produce the most accurate forecast?",
+      "downloads": 28066,
+      "score": 173,
+      "tags": [
+        "earth and nature",
+        "real estate",
+        "time series analysis"
+      ],
+      "url": "https://www.kaggle.com/datasets/htagholdings/property-sales",
+      "updated_at": "2019-08-12T10:07:10.35Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:felixzhao/productdemandforecasting",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Forecasts for Product Demand (felixzhao/productdemandforecasting)",
+      "summary": "Make Accurate Forecasts for Thousands of Different Products",
+      "downloads": 27117,
+      "score": 345,
+      "tags": [
+        "business",
+        "investing"
+      ],
+      "url": "https://www.kaggle.com/datasets/felixzhao/productdemandforecasting",
+      "updated_at": "2017-08-25T02:42:57.853Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:bricevergnou/spotify-recommendation",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Spotify Recommendation (bricevergnou/spotify-recommendation)",
+      "summary": "200 songs and their statistics",
+      "downloads": 26505,
+      "score": 232,
+      "tags": [
+        "music",
+        "earth and nature",
+        "computer science",
+        "programming",
+        "beginner",
+        "intermediate",
+        "classification",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/bricevergnou/spotify-recommendation",
+      "updated_at": "2021-07-27T20:06:27.08Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:tevecsystems/retail-sales-forecasting",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Retail Sales Forecasting (tevecsystems/retail-sales-forecasting)",
+      "summary": "Short term forecasting to optimize in-store inventories",
+      "downloads": 24452,
+      "score": 205,
+      "tags": [
+        "business",
+        "finance",
+        "investing"
+      ],
+      "url": "https://www.kaggle.com/datasets/tevecsystems/retail-sales-forecasting",
+      "updated_at": "2017-07-31T22:23:34.033Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:barun2104/telecom-churn",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Customer Churn (barun2104/telecom-churn)",
+      "summary": "Predict Customer Churn in a Telecom Industry",
+      "downloads": 23631,
+      "score": 173,
+      "tags": [
+        "business",
+        "tabular",
+        "binary classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/barun2104/telecom-churn",
+      "updated_at": "2020-03-23T16:30:13.047Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:parasharmanas/movie-recommendation-system",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Movie Recommendation System (parasharmanas/movie-recommendation-system)",
+      "summary": "This project implements a movie recommendation system using ML.",
+      "downloads": 23430,
+      "score": 166,
+      "tags": [
+        "arts and entertainment",
+        "movies and tv shows"
+      ],
+      "url": "https://www.kaggle.com/datasets/parasharmanas/movie-recommendation-system",
+      "updated_at": "2023-06-08T06:56:05.297Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:kannanaikkal/food-demand-forecasting",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Food Demand Forecasting (kannanaikkal/food-demand-forecasting)",
+      "summary": "Predict the number of orders for upcoming 10 weeks",
+      "downloads": 20793,
+      "score": 148,
+      "tags": [
+        "earth and nature",
+        "business",
+        "exploratory data analysis",
+        "time series analysis"
+      ],
+      "url": "https://www.kaggle.com/datasets/kannanaikkal/food-demand-forecasting",
+      "updated_at": "2020-05-08T05:41:47.913Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:brycecf/give-me-some-credit-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Give Me Some Credit :: 2011 Competition Data (brycecf/give-me-some-credit-dataset)",
+      "summary": "Improve on the state of the art in credit scoring.",
+      "downloads": 18722,
+      "score": 140,
+      "tags": [
+        "computer science",
+        "investing"
+      ],
+      "url": "https://www.kaggle.com/datasets/brycecf/give-me-some-credit-dataset",
+      "updated_at": "2017-08-09T20:08:21.857Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:podsyp/time-series-starter-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Time Series starter dataset (podsyp/time-series-starter-dataset)",
+      "summary": "Predict future sales",
+      "downloads": 16831,
+      "score": 101,
+      "tags": [
+        "business",
+        "tabular",
+        "regression",
+        "investing",
+        "denoising"
+      ],
+      "url": "https://www.kaggle.com/datasets/podsyp/time-series-starter-dataset",
+      "updated_at": "2020-05-02T01:07:25.83Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:amanalisiddiqui/fraud-detection-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Fraud Detection Dataset (amanalisiddiqui/fraud-detection-dataset)",
+      "summary": "Detect Fraud on the go with a comprehensive dataset (6.3+ Mil Rows)",
+      "downloads": 16022,
+      "score": 90,
+      "tags": [
+        "finance",
+        "banking",
+        "tabular",
+        "binary classification",
+        "tabular classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/amanalisiddiqui/fraud-detection-dataset",
+      "updated_at": "2025-03-28T08:08:56.35Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:whenamancodes/fraud-detection",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Fraud Detection (whenamancodes/fraud-detection)",
+      "summary": "Anonymized credit card transactions labeled as fraudulent or genuine",
+      "downloads": 14343,
+      "score": 148,
+      "tags": [
+        "finance",
+        "banking",
+        "computer science",
+        "classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/whenamancodes/fraud-detection",
+      "updated_at": "2022-09-12T11:54:40.55Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:theforcecoder/wind-power-forecasting",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Wind Power Forecasting (theforcecoder/wind-power-forecasting)",
+      "summary": "Two-and-half years data for a windmill",
+      "downloads": 14338,
+      "score": 143,
+      "tags": [
+        "renewable energy",
+        "time series analysis"
+      ],
+      "url": "https://www.kaggle.com/datasets/theforcecoder/wind-power-forecasting",
+      "updated_at": "2020-07-24T14:55:26.227Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:saurabhshahane/electricity-load-forecasting",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Electricity Load Forecasting (saurabhshahane/electricity-load-forecasting)",
+      "summary": "Short-term electricity load forecasting (Panama case study)",
+      "downloads": 13954,
+      "score": 136,
+      "tags": [
+        "electricity"
+      ],
+      "url": "https://www.kaggle.com/datasets/saurabhshahane/electricity-load-forecasting",
+      "updated_at": "2021-04-30T15:20:22.623Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/titanic",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Titanic - Machine Learning from Disaster [Reward: Knowledge]",
+      "summary": "Start here! Predict survival on the Titanic and get familiar with ML basics",
+      "downloads": 10789,
+      "score": 0,
+      "tags": [
+        "beginner",
+        "tabular",
+        "binary classification",
+        "categorizationaccuracy"
+      ],
+      "url": "https://www.kaggle.com/competitions/titanic",
+      "updated_at": "2030-01-01T00:00:00Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:samuelcortinhas/time-series-practice-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Time Series Practice Dataset (samuelcortinhas/time-series-practice-dataset)",
+      "summary": "Synthetic time series data",
+      "downloads": 9651,
+      "score": 70,
+      "tags": [
+        "business",
+        "beginner",
+        "intermediate",
+        "time series analysis",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/samuelcortinhas/time-series-practice-dataset",
+      "updated_at": "2022-02-19T13:49:55.017Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:sankha1998/tmdb-top-10000-popular-movies-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Popular Movies of IMDb (sankha1998/tmdb-top-10000-popular-movies-dataset)",
+      "summary": "Build Movie Recommender System",
+      "downloads": 8569,
+      "score": 145,
+      "tags": [
+        "arts and entertainment",
+        "movies and tv shows",
+        "nlp",
+        "data visualization",
+        "recommender systems"
+      ],
+      "url": "https://www.kaggle.com/datasets/sankha1998/tmdb-top-10000-popular-movies-dataset",
+      "updated_at": "2026-12-08T06:15:02.95Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:kapturovalexander/bank-credit-scoring",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "🏦💳👨‍🦳👩‍ Credit scoring for borrowers in bank (kapturovalexander/bank-credit-scoring)",
+      "summary": "Clean this dataset before",
+      "downloads": 7044,
+      "score": 133,
+      "tags": [
+        "finance",
+        "lending",
+        "banking",
+        "economics",
+        "beginner",
+        "intermediate"
+      ],
+      "url": "https://www.kaggle.com/datasets/kapturovalexander/bank-credit-scoring",
+      "updated_at": "2025-02-18T08:15:47.29Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:gargmanas/movierecommenderdataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Movie Recommender System Dataset (gargmanas/movierecommenderdataset)",
+      "summary": "Ever wondered how Netflix or Google recommends you movies?",
+      "downloads": 5157,
+      "score": 67,
+      "tags": [
+        "recommender systems",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/gargmanas/movierecommenderdataset",
+      "updated_at": "2021-05-02T09:09:23.89Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:chrisfilo/demand",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "DEMAND (chrisfilo/demand)",
+      "summary": "multi-channel recordings of acoustic noise in diverse environments",
+      "downloads": 4713,
+      "score": 37,
+      "tags": [
+        "arts and entertainment",
+        "music",
+        "classification",
+        "multiclass classification",
+        "audio"
+      ],
+      "url": "https://www.kaggle.com/datasets/chrisfilo/demand",
+      "updated_at": "2020-02-04T19:41:36.023Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "House Prices - Advanced Regression Techniques [Reward: Knowledge]",
+      "summary": "Predict sales prices and practice feature engineering, RFs, and gradient boosting",
+      "downloads": 4498,
+      "score": 0,
+      "tags": [
+        "tabular",
+        "regression",
+        "rmsle"
+      ],
+      "url": "https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques",
+      "updated_at": "2030-01-01T00:00:00Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:rxsraghavagrawal/book-recommender-system",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "Book Recommender System (rxsraghavagrawal/book-recommender-system)",
+      "summary": "Unsupervised Learning Clustering problem Statement",
+      "downloads": 3554,
+      "score": 39,
+      "tags": [
+        "categorical",
+        "computer science",
+        "tabular"
+      ],
+      "url": "https://www.kaggle.com/datasets/rxsraghavagrawal/book-recommender-system",
+      "updated_at": "2021-06-26T07:57:54.823Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/home-data-for-ml-course",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Housing Prices Competition for Kaggle Learn Users [Reward: Knowledge]",
+      "summary": "Apply what you learned in the Machine Learning course on Kaggle Learn alongside others in the course.",
+      "downloads": 3502,
+      "score": 0,
+      "tags": [
+        "mae"
+      ],
+      "url": "https://www.kaggle.com/competitions/home-data-for-ml-course",
+      "updated_at": "2030-01-01T23:59:00Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:veeralakrishna/predict-demand",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "forecasting",
+      "title": "Predict Demand (veeralakrishna/predict-demand)",
+      "summary": "Demand Prediction Problem",
+      "downloads": 3126,
+      "score": 44,
+      "tags": [
+        "religion and belief systems",
+        "business",
+        "education",
+        "jobs and career"
+      ],
+      "url": "https://www.kaggle.com/datasets/veeralakrishna/predict-demand",
+      "updated_at": "2020-02-07T08:43:15.98Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:otto/recsys-dataset",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "recommendation",
+      "title": "OTTO Recommender Systems Dataset (otto/recsys-dataset)",
+      "summary": "A real-world e-commerce dataset for session-based recommender systems research.",
+      "downloads": 2911,
+      "score": 31,
+      "tags": [
+        "recommender systems",
+        "tabular",
+        "retail and shopping",
+        "e-commerce services"
+      ],
+      "url": "https://www.kaggle.com/datasets/otto/recsys-dataset",
+      "updated_at": "2023-02-13T13:27:14.1Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/spaceship-titanic",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Spaceship Titanic [Reward: Knowledge]",
+      "summary": "Predict which passengers are transported to an alternate dimension",
+      "downloads": 2389,
+      "score": 0,
+      "tags": [
+        "beginner",
+        "tabular",
+        "binary classification",
+        "categorizationaccuracy"
+      ],
+      "url": "https://www.kaggle.com/competitions/spaceship-titanic",
+      "updated_at": "2030-01-01T00:00:00Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/store-sales-time-series-forecasting",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Store Sales - Time Series Forecasting [Reward: Knowledge]",
+      "summary": "Use machine learning to predict grocery sales",
+      "downloads": 1314,
+      "score": 0,
+      "tags": [
+        "beginner",
+        "time series analysis",
+        "tabular",
+        "rmsle"
+      ],
+      "url": "https://www.kaggle.com/competitions/store-sales-time-series-forecasting",
+      "updated_at": "2030-06-30T23:59:00Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:islombekdavronov/creditscoring-data",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Credit-scoring data (islombekdavronov/creditscoring-data)",
+      "summary": "The data is collect from real sources.",
+      "downloads": 1269,
+      "score": 11,
+      "tags": [
+        "banking",
+        "intermediate",
+        "data cleaning",
+        "classification",
+        "text"
+      ],
+      "url": "https://www.kaggle.com/datasets/islombekdavronov/creditscoring-data",
+      "updated_at": "2021-12-29T17:23:54.967Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:shahrukhkhan/microfinance-loan-credit-scoring",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "Microfinance Loan Credit Scoring (shahrukhkhan/microfinance-loan-credit-scoring)",
+      "summary": "Identify the farmers who deserve the bank's loan most!",
+      "downloads": 1135,
+      "score": 23,
+      "tags": [
+        "business",
+        "finance",
+        "lending",
+        "food"
+      ],
+      "url": "https://www.kaggle.com/datasets/shahrukhkhan/microfinance-loan-credit-scoring",
+      "updated_at": "2020-01-02T12:49:41.04Z"
+    },
+    {
+      "uid": "KAGGLE_DATASET:elsnkazm/german-credit-scoring-data",
+      "source": "KAGGLE_DATASET",
+      "role": "DATA_SCIENCE",
+      "topic": "fraud-churn-risk",
+      "title": "German Credit Scoring Data (elsnkazm/german-credit-scoring-data)",
+      "summary": "Credit dataset from UCI repository",
+      "downloads": 896,
+      "score": 9,
+      "tags": [
+        "earth and nature",
+        "education",
+        "banking",
+        "tabular",
+        "tabular classification"
+      ],
+      "url": "https://www.kaggle.com/datasets/elsnkazm/german-credit-scoring-data",
+      "updated_at": "2024-01-17T10:44:44.357Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/nlp-getting-started",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Natural Language Processing with Disaster Tweets [Reward: Knowledge]",
+      "summary": "Predict which Tweets are about real disasters and which ones are not",
+      "downloads": 781,
+      "score": 0,
+      "tags": [
+        "nlp",
+        "text",
+        "binary classification",
+        "custom metric"
+      ],
+      "url": "https://www.kaggle.com/competitions/nlp-getting-started",
+      "updated_at": "2030-01-01T00:00:00Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/llm-classification-finetuning",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "LLM Classification Finetuning [Reward: Knowledge]",
+      "summary": "Finetune LLMs to Predict Human Preference using Chatbot Arena conversations",
+      "downloads": 438,
+      "score": 0,
+      "tags": [
+        "languages",
+        "text conversation",
+        "log loss"
+      ],
+      "url": "https://www.kaggle.com/competitions/llm-classification-finetuning",
+      "updated_at": "2030-07-01T23:59:00Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/connectx",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Connect X [Reward: Knowledge]",
+      "summary": "Connect your checkers in a row before your opponent!",
+      "downloads": 372,
+      "score": 0,
+      "tags": [
+        "simulations",
+        "custom metric"
+      ],
+      "url": "https://www.kaggle.com/competitions/connectx",
+      "updated_at": "2030-01-01T00:00:00Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/tpu-getting-started",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Petals to the Metal - Flower Classification on TPU [Reward: Knowledge]",
+      "summary": "Getting Started with TPUs on Kaggle!",
+      "downloads": 99,
+      "score": 0,
+      "tags": [
+        "image",
+        "multiclass classification",
+        "fscoremacro"
+      ],
+      "url": "https://www.kaggle.com/competitions/tpu-getting-started",
+      "updated_at": "2030-06-03T23:59:00Z"
+    },
+    {
+      "uid": "KAGGLE_COMP:https://www.kaggle.com/competitions/contradictory-my-dear-watson",
+      "source": "KAGGLE_COMP",
+      "role": "DATA_SCIENCE",
+      "topic": "competition-getting-started",
+      "title": "Contradictory, My Dear Watson [Reward: Knowledge]",
+      "summary": "Detecting contradiction and entailment in multilingual text using TPUs",
+      "downloads": 87,
+      "score": 0,
+      "tags": [
+        "nlp",
+        "text",
+        "multiclass classification",
+        "categorizationaccuracy"
+      ],
+      "url": "https://www.kaggle.com/competitions/contradictory-my-dear-watson",
+      "updated_at": "2030-07-01T23:59:00Z"
+    }
+  ]
+}
